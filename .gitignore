@@ -1,42 +1,47 @@
-# Gradle files
-.gradle/
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
 build/
+**/build/
+
+# Gradle & Kotlin
+.gradle/
 .kotlin/
 
 # Local configuration file (sdk path, etc)
 local.properties
+/local.properties
 
-# Log/OS Files
+# Log / Profiling / Output files
 *.log
+*.hprof
+output-metadata.json
 
-# Android Studio generated files and folders
+# Android Studio / IntelliJ
+*.iml
+.idea/
+*.ipr
+*.iws
 captures/
 .externalNativeBuild/
 .cxx/
-*.aab
-*.apk
-output-metadata.json
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
+# Keystore and signing credentials
 *.jks
 *.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
-
-# Submodule / nested build outputs & signing config
-**/build/
 keystore.properties
+
+# Google Services
+google-services.json
 
 # OS files
 .DS_Store
